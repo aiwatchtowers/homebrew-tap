@@ -1,6 +1,6 @@
 cask "watchtower" do
-  version "0.36.0"
-  sha256 "7c6653694deb9782cba3cb2051af4377f768bc2bceef34703d0dd2e5f66469b5"
+  version "0.37.0"
+  sha256 "6bb7fa552ac0f14cdcdb4e3b70b8beaec8ecb352da6dd0a70013e65b810d89bf"
 
   url "https://github.com/aiwatchtowers/watchtower/releases/download/v#{version}/Watchtower-#{version}-arm64.zip"
   name "Watchtower"
